@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.7.7",
+  "versionCode": 23,
+  "versionName": "1.7.8",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "쿠팡 포그라운드 위치 알림 오탐 차단 · 쿠팡 운행 ON/OFF 로딩 오판 수정 · 상시 오버레이 아이콘 깜빡임 제거"
+  "notes": "배민 첫 화면 '운행시작' 버튼 자동 클릭 추가 · 한 앱 지연 시에도 다음 앱(쿠팡) 계속 전환"
 }
