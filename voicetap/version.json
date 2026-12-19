@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "1.9.4",
+  "versionCode": 34,
+  "versionName": "1.9.5",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
   "apkPath": "releases/VoiceTap-latest-debug.apk",
-  "notes": "잡음·바람 소리 음성 필터링 강화, 말로 하는 지출 기록 및 오늘 순수익 정산 추가"
+  "notes": "타임라인 배달 기록에 고객 요청사항·공동현관 비밀번호 자동 저장 및 표시"
 }
