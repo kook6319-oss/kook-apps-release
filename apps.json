@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "hub": "kook-apps-release",
+  "description": "공개 앱 배포 허브 — 배포용 APK와 버전 정보만 올라갑니다.",
+  "versionJsonConvention": "<app>/version.json — {\"versionCode\", \"versionName\", \"apkUrl\", \"notes\"}",
+  "apps": [
+    {
+      "id": "voicetap",
+      "name": "VoiceTap",
+      "description": "배달 콜 자동 수락·음성 명령·볼륨 수락·콜 알림 자동 열기·인앱 원클릭 업데이트",
+      "status": "active",
+      "versionJson": "voicetap/version.json",
+      "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk"
+    },
+    {
+      "id": "timelapse",
+      "name": "타임랩스",
+      "description": "준비 중",
+      "status": "planned",
+      "versionJson": "timelapse/version.json"
+    },
+    {
+      "id": "ledger",
+      "name": "가계부",
+      "description": "준비 중",
+      "status": "planned",
+      "versionJson": "ledger/version.json"
+    }
+  ]
+}
