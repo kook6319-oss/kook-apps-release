@@ -7,8 +7,8 @@
 
 | 항목 | 링크 |
 |---|---|
-| 최신 버전 APK (v1.7.9) | [voicetap/VoiceTap-latest-debug.apk](voicetap/VoiceTap-latest-debug.apk) |
-| 버전 고정 APK (v1.7.9) | [voicetap/VoiceTap-v1.7.9-debug.apk](voicetap/VoiceTap-v1.7.9-debug.apk) |
+| 최신 버전 APK (v1.8.0) | [voicetap/VoiceTap-latest-debug.apk](voicetap/VoiceTap-latest-debug.apk) |
+| 버전 고정 APK (v1.8.0) | [voicetap/VoiceTap-v1.8.0-debug.apk](voicetap/VoiceTap-v1.8.0-debug.apk) |
 | 버전 정보(인앱 업데이트용) | [voicetap/version.json](voicetap/version.json) |
 
 - 최신 APK 직접 링크: `https://github.com/kook6319-oss/kook-apps-release/raw/main/voicetap/VoiceTap-latest-debug.apk`
@@ -21,7 +21,7 @@
 
 | 앱 | 폴더 | 상태 | 최신 버전 |
 |---|---|---|---|
-| VoiceTap | `voicetap/` | 배포 중 | v1.7.9 (versionCode 24) |
+| VoiceTap | `voicetap/` | 배포 중 | v1.8.0 (versionCode 25) |
 | 타임랩스 | `timelapse/` | 준비 중 (자리만 확보) | - |
 | 가계부 | `ledger/` | 준비 중 (자리만 확보) | - |
 
@@ -35,7 +35,7 @@ apps.json                 등록 앱 목록 · version.json 경로 규약
 voicetap/
   version.json            VoiceTap 인앱 업데이트 매니페스트
   VoiceTap-latest-debug.apk   항상 최신 APK (고정 URL)
-  VoiceTap-v1.7.9-debug.apk   버전별 APK 보관 (이전: v1.7.8, v1.7.7, v1.7.6, v1.7.5, v1.7.4, v1.7.3, v1.7.2, v1.7.1, v1.7.0, v1.6.4, v1.6.3, v1.6.2, v1.6.1, v1.6.0, v1.5.2, v1.5.1, v1.5, v1.4.1)
+  VoiceTap-v1.8.0-debug.apk   버전별 APK 보관 (이전: v1.7.9, v1.7.8, v1.7.7, v1.7.6, v1.7.5, v1.7.4, v1.7.3, v1.7.2, v1.7.1, v1.7.0, v1.6.4, v1.6.3, v1.6.2, v1.6.1, v1.6.0, v1.5.2, v1.5.1, v1.5, v1.4.1)
 timelapse/.gitkeep        타임랩스 앱 자리 (예정)
 ledger/.gitkeep           가계부 앱 자리 (예정)
 ```
@@ -46,10 +46,10 @@ ledger/.gitkeep           가계부 앱 자리 (예정)
 
 ```json
 {
-  "versionCode": 24,
-  "versionName": "1.7.9",
+  "versionCode": 25,
+  "versionName": "1.8.0",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "디버그(📋) 버튼 사라짐 수정 · 쿠팡 온라인/오프라인 스위치 전환 검증 및 재시도 · 퇴근 타임아웃 18초 연장"
+  "notes": "거절·배차취소 수입 오기록 차단 · 수입 내역 삭제(✕) 추가 · 통화 중 오버레이 유지 · 쿠팡 신형 슬라이드 바 스와이프 지원"
 }
 ```
 
