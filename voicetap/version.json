@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.7.6",
+  "versionCode": 22,
+  "versionName": "1.7.7",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "주행 중 짧은 TTS 음성 안내 · 조건 미달 콜 자동 거절 옵션 · 오늘 목표 수입 달성 바 및 콜 수신 시 화면 깨우기"
+  "notes": "쿠팡 포그라운드 위치 알림 오탐 차단 · 쿠팡 운행 ON/OFF 로딩 오판 수정 · 상시 오버레이 아이콘 깜빡임 제거"
 }
