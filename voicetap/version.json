@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "1.10.0",
+  "versionCode": 40,
+  "versionName": "1.10.1",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
   "apkPath": "releases/VoiceTap-latest-debug.apk",
-  "notes": "배민 마이페이지·쿠팡 배달목록 오탐 차단 — 혜택받기·배정 취소하기를 수락/거절로 오인식하던 문제, 알림 운행종료 정리 누락, 대기 복귀 가짜 완료 가드"
+  "notes": "타임라인 지도를 카카오 지도로 전환(실패 시 기존 지도로 자동 전환)"
 }
