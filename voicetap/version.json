@@ -1,1 +1,1 @@
-{"versionCode": 7, "versionName": "1.5.0", "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk", "notes": "배차 중 타앱 자동수락 잠금 · 오늘 수락/거절 통계 · UI 정리"}
+{"versionCode": 8, "versionName": "1.5.1", "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk", "notes": "기본 덤프 저장소를 kook6319-oss/voicetap-dumps(비공개)로 분리 · 예전 기본값 자동 전환"}
