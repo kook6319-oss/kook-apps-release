@@ -1,1 +1,1 @@
-{"versionCode": 8, "versionName": "1.5.1", "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk", "notes": "기본 덤프 저장소를 kook6319-oss/voicetap-dumps(비공개)로 분리 · 예전 기본값 자동 전환"}
+{"versionCode": 9, "versionName": "1.5.2", "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk", "notes": "배터리 절전 최적화(화면 꺼짐 휴면·콜/배달앱 화면 시에만 음성 활성) · 인앱 업데이트 0초 캐시 우회"}
