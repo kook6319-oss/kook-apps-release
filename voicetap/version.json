@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.3",
+  "versionCode": 14,
+  "versionName": "1.6.4",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "토스/배민커넥트식 단일 흐름 UI 리디자인(네모 카드 제거) · 1탭 조건 프리셋 · 고급 설정 접기 · 타임라인 풀스크린 지도"
+  "notes": "초고밀도 주행 홈(빠른 토글 칩 추가·빈 공간 압축) · 접근성 '제한된 설정 허용' 원탭 가이드 · 전체 기능 전수 점검"
 }
