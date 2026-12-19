@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.8.2",
+  "versionCode": 28,
+  "versionName": "1.8.3",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "쿠팡이츠 우상단 토글 스위치 직접 터치 수정"
+  "notes": "쿠팡이츠 운행 종료 시 로딩 중 이미 꺼짐 오판 방지"
 }
