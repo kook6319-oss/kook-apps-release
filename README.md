@@ -7,8 +7,8 @@
 
 | 항목 | 링크 |
 |---|---|
-| 최신 버전 APK (v1.7.1) | [voicetap/VoiceTap-latest-debug.apk](voicetap/VoiceTap-latest-debug.apk) |
-| 버전 고정 APK (v1.7.1) | [voicetap/VoiceTap-v1.7.1-debug.apk](voicetap/VoiceTap-v1.7.1-debug.apk) |
+| 최신 버전 APK (v1.7.2) | [voicetap/VoiceTap-latest-debug.apk](voicetap/VoiceTap-latest-debug.apk) |
+| 버전 고정 APK (v1.7.2) | [voicetap/VoiceTap-v1.7.2-debug.apk](voicetap/VoiceTap-v1.7.2-debug.apk) |
 | 버전 정보(인앱 업데이트용) | [voicetap/version.json](voicetap/version.json) |
 
 - 최신 APK 직접 링크: `https://github.com/kook6319-oss/kook-apps-release/raw/main/voicetap/VoiceTap-latest-debug.apk`
@@ -21,7 +21,7 @@
 
 | 앱 | 폴더 | 상태 | 최신 버전 |
 |---|---|---|---|
-| VoiceTap | `voicetap/` | 배포 중 | v1.7.1 (versionCode 16) |
+| VoiceTap | `voicetap/` | 배포 중 | v1.7.2 (versionCode 17) |
 | 타임랩스 | `timelapse/` | 준비 중 (자리만 확보) | - |
 | 가계부 | `ledger/` | 준비 중 (자리만 확보) | - |
 
@@ -35,7 +35,7 @@ apps.json                 등록 앱 목록 · version.json 경로 규약
 voicetap/
   version.json            VoiceTap 인앱 업데이트 매니페스트
   VoiceTap-latest-debug.apk   항상 최신 APK (고정 URL)
-  VoiceTap-v1.7.1-debug.apk   버전별 APK 보관 (이전: v1.7.0, v1.6.4, v1.6.3, v1.6.2, v1.6.1, v1.6.0, v1.5.2, v1.5.1, v1.5, v1.4.1)
+  VoiceTap-v1.7.2-debug.apk   버전별 APK 보관 (이전: v1.7.1, v1.7.0, v1.6.4, v1.6.3, v1.6.2, v1.6.1, v1.6.0, v1.5.2, v1.5.1, v1.5, v1.4.1)
 timelapse/.gitkeep        타임랩스 앱 자리 (예정)
 ledger/.gitkeep           가계부 앱 자리 (예정)
 ```
@@ -46,10 +46,10 @@ ledger/.gitkeep           가계부 앱 자리 (예정)
 
 ```json
 {
-  "versionCode": 16,
-  "versionName": "1.7.1",
+  "versionCode": 17,
+  "versionName": "1.7.2",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "배민(최대 3건)·쿠팡(최대 2건) 멀티배달 실스펙 반영 · 전체 기능/에러/UI 체크리스트 점검 및 일괄 보완"
+  "notes": "실내 GPS 거미줄 차단(GPS 전용·정지 드리프트 필터) · 타임라인 지도 자유 이동/확대축소 · 동선 구간 삭제"
 }
 ```
 
