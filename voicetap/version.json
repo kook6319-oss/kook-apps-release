@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "1.10.1",
+  "versionCode": 41,
+  "versionName": "1.11.0",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
   "apkPath": "releases/VoiceTap-latest-debug.apk",
-  "notes": "타임라인 지도를 카카오 지도로 전환(실패 시 기존 지도로 자동 전환)"
+  "notes": "화면 전면 개선 — ON/OFF 알약 버튼·섹션별 설명·고급 설정 모달·홈 실시간 피드창·아이콘·반응형·타임라인 네이티브 UI·지도 로딩/폴백 안내·확대/축소 버튼 높이 수정"
 }
