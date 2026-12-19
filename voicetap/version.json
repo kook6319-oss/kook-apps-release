@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.8.0",
+  "versionCode": 26,
+  "versionName": "1.8.1",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "거절·배차취소 수입 오기록 차단 · 수입 내역 삭제(✕) 추가 · 통화 중 오버레이 유지 · 쿠팡 신형 슬라이드 바 스와이프 지원"
+  "notes": "쿠팡 신형 가로 슬라이드 바 스와이프 안쪽 좌표(600ms) 및 재시도 방향 수정"
 }
