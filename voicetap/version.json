@@ -1,1 +1,6 @@
-{"versionCode": 10, "versionName": "1.6.0", "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk", "notes": "운행동선 GPS 타임라인 지도 · 운행시간/거리 · 배민/쿠팡 수입내역 · 오배달 방지 완료 사진 기록 추가"}
+{
+  "versionCode": 11,
+  "versionName": "1.6.1",
+  "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
+  "notes": "UI 고밀도화(4탭 주행 계기판) · 배민/쿠팡 비율 바 & 시간대별 수익 차트 · 동선 지도 플랫폼별 색상 구분"
+}
