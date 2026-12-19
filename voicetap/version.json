@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.7.0",
+  "versionCode": 16,
+  "versionName": "1.7.1",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "멀티 배달(묶음·추가배차) 동시 진행 큐 지원 · UI 및 퇴근 버튼 도크 정돈 · 타임라인 자동 줌·구간 속도 분석"
+  "notes": "배민(최대 3건)·쿠팡(최대 2건) 멀티배달 실스펙 반영 · 전체 기능/에러/UI 체크리스트 점검 및 일괄 보완"
 }
