@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "1.9.6",
+  "versionCode": 36,
+  "versionName": "1.9.7",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
   "apkPath": "releases/VoiceTap-latest-debug.apk",
-  "notes": "운행종료 알림 오탐 차단·상단 알약 길게 눌러 지출 말하기·대기 중 양쪽 자동 ON 토글 분리"
+  "notes": "배차 중 교차로 껐던 앱만 완료 후 자동 복구(원래 꺼둔 앱 오작동 켜기 방지)"
 }
