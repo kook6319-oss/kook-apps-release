@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "1.9.9",
+  "versionCode": 39,
+  "versionName": "1.10.0",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
   "apkPath": "releases/VoiceTap-latest-debug.apk",
-  "notes": "지도 배경이 안 뜰 때 기본 지도로 자동 전환(지도 라이브러리도 예비 경로 추가)"
+  "notes": "배민 마이페이지·쿠팡 배달목록 오탐 차단 — 혜택받기·배정 취소하기를 수락/거절로 오인식하던 문제, 알림 운행종료 정리 누락, 대기 복귀 가짜 완료 가드"
 }
