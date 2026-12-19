@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.9.2",
+  "versionCode": 32,
+  "versionName": "1.9.3",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
   "apkPath": "releases/VoiceTap-latest-debug.apk",
-  "notes": "손 수락 콜 금액·건수 자동 복원, 완료 건수 누락 방지, 쿠팡 상단 추가 콜 배너 자동 펼침·거절, 음성 절전 재가동 수정, 손 거절 카운팅·단건/묶음 표기"
+  "notes": "교차 종료 시 타앱 콜 자동 거절 후 OFF, 완료 결과 화면 0원 금액 자동 보충"
 }
