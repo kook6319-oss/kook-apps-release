@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.9.3",
+  "versionCode": 33,
+  "versionName": "1.9.4",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
   "apkPath": "releases/VoiceTap-latest-debug.apk",
-  "notes": "교차 종료 시 타앱 콜 자동 거절 후 OFF, 완료 결과 화면 0원 금액 자동 보충"
+  "notes": "잡음·바람 소리 음성 필터링 강화, 말로 하는 지출 기록 및 오늘 순수익 정산 추가"
 }
