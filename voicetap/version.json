@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.6.4",
+  "versionCode": 15,
+  "versionName": "1.7.0",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "초고밀도 주행 홈(빠른 토글 칩 추가·빈 공간 압축) · 접근성 '제한된 설정 허용' 원탭 가이드 · 전체 기능 전수 점검"
+  "notes": "멀티 배달(묶음·추가배차) 동시 진행 큐 지원 · UI 및 퇴근 버튼 도크 정돈 · 타임라인 자동 줌·구간 속도 분석"
 }
