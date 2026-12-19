@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.9.1",
+  "versionCode": 31,
+  "versionName": "1.9.2",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
   "apkPath": "releases/VoiceTap-latest-debug.apk",
-  "notes": "쿠팡 완료 사진 자동 캡처, 배민·쿠팡 교차 자동 ON/OFF, 배민 바텀시트 자동 올리기, 묶음 완료 건수 반영·손 수락 진행 보정·운행 중 도착 음성 상시 인식"
+  "notes": "손 수락 콜 금액·건수 자동 복원, 완료 건수 누락 방지, 쿠팡 상단 추가 콜 배너 자동 펼침·거절, 음성 절전 재가동 수정, 손 거절 카운팅·단건/묶음 표기"
 }
