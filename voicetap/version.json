@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.7.5",
+  "versionCode": 21,
+  "versionName": "1.7.6",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "이모티콘 전면 제거 · 네이티브 벡터 아이콘 및 모던 버튼/하단 탭 UI 통일"
+  "notes": "주행 중 짧은 TTS 음성 안내 · 조건 미달 콜 자동 거절 옵션 · 오늘 목표 수입 달성 바 및 콜 수신 시 화면 깨우기"
 }
