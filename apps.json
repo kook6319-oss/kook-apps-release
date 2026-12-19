@@ -7,7 +7,7 @@
     {
       "id": "voicetap",
       "name": "VoiceTap",
-      "description": "배달 콜 자동 수락·음성 명령·볼륨 수락·콜 알림 자동 열기·인앱 원클릭 업데이트",
+      "description": "배달 콜 자동 수락·음성 명령·볼륨 수락·콜 알림 자동 열기·배차 중 타앱 자동수락 잠금·오늘 수락/거절 통계·인앱 원클릭 업데이트",
       "status": "active",
       "versionJson": "voicetap/version.json",
       "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk"
