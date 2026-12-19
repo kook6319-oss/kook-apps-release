@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.8.1",
+  "versionCode": 27,
+  "versionName": "1.8.2",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "쿠팡 신형 가로 슬라이드 바 스와이프 안쪽 좌표(600ms) 및 재시도 방향 수정"
+  "notes": "쿠팡이츠 우상단 토글 스위치 직접 터치 수정"
 }
