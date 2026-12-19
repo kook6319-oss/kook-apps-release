@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "1.9.7",
+  "versionCode": 37,
+  "versionName": "1.9.8",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
   "apkPath": "releases/VoiceTap-latest-debug.apk",
-  "notes": "배차 중 교차로 껐던 앱만 완료 후 자동 복구(원래 꺼둔 앱 오작동 켜기 방지)"
+  "notes": "타임라인 지도 배경을 밝고 정갈한 CARTO 라이트 스타일로 교체(확대·이동 그대로)"
 }
