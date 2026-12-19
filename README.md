@@ -46,10 +46,10 @@ ledger/.gitkeep           가계부 앱 자리 (예정)
 
 ```json
 {
-  "versionCode": 9,
-  "versionName": "1.5.2",
+  "versionCode": 10,
+  "versionName": "1.6.0",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "배터리 절전 최적화(화면 꺼짐 휴면·콜/배달앱 화면 시에만 음성 활성) · 인앱 업데이트 0초 캐시 우회"
+  "notes": "운행동선 GPS 타임라인 지도 · 운행시간/거리 · 배민/쿠팡 수입내역 · 오배달 방지 완료 사진 기록 추가"
 }
 ```
 
