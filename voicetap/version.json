@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.7.2",
+  "versionCode": 18,
+  "versionName": "1.7.3",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "실내 GPS 거미줄 차단(GPS 전용·정지 드리프트 필터) · 타임라인 지도 자유 이동/확대축소 · 동선 구간 삭제"
+  "notes": "스마트 블루투스 마이크 자동 전환(음성 시만 연결·평소 고음질 음악 유지) · 운행 시작 시 배민/쿠팡 자동 실행"
 }
