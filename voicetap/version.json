@@ -1,6 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.9.0",
+  "versionCode": 30,
+  "versionName": "1.9.1",
   "apkUrl": "https://raw.githubusercontent.com/kook6319-oss/kook-apps-release/main/voicetap/VoiceTap-latest-debug.apk",
-  "notes": "쿠팡 배달상태 촬영·밀어서 완료 지원, 멀티콜 전용 조건 분리, 진행 건수 누적 수정"
+  "apkPath": "releases/VoiceTap-latest-debug.apk",
+  "notes": "쿠팡 완료 사진 자동 캡처, 배민·쿠팡 교차 자동 ON/OFF, 배민 바텀시트 자동 올리기, 묶음 완료 건수 반영·손 수락 진행 보정·운행 중 도착 음성 상시 인식"
 }
